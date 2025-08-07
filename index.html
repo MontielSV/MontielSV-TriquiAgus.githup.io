@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Triqui Bonito — Juego</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Triqui</h1>
+      <p class="subtitle">Dos jugadores · Diviértete · Pulsa una casilla para jugar</p>
+    </header>
+
+    <section class="board-area">
+      <div class="scoreboard">
+        <div class="player" id="playerX">X: <span class="score" id="scoreX">0</span></div>
+        <button id="restart" class="btn">Reiniciar partida</button>
+        <div class="player" id="playerO">O: <span class="score" id="scoreO">0</span></div>
+      </div>
+
+      <div class="board" id="board" aria-label="Tablero de triqui" role="grid">
+        <!-- 9 casillas generadas por JS -->
+      </div>
+
+      <div class="controls">
+        <div id="status" class="status">Turno: <strong id="turn">X</strong></div>
+        <button id="resetScores" class="btn ghost">Reiniciar puntuaciones</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small> 💚❤💚 </small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
